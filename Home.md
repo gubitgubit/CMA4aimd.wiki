@@ -1,0 +1,5 @@
+Welcome to the CMA4aimd wiki!
+
+The Algorithm of Chemical Species Analysis for Ab Intio Molecular Dynamics Simulations and Its Application.
+
+In ab initio molecular dynamics (AIMD) simulations of chemical reactions, it is important but difficult to identify the chemical species in the trajectory automatically and quickly. In this paper, based on the chemical graph theory, an algorithm for molecular species identification, according to the molecular coordinates and empirical bond length database, is presented. As an example, the chemical species in condensed glycine at room temperature are investigated with our algorithm in detail. The chemical species, including canonical and zwitterionic glycine, their protonated and de-protonated states, and the free protons, are all identified, counted and recorded correctly. Potential applications and further development of the algorithm are also discussed.
